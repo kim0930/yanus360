@@ -152,6 +152,7 @@
     }
   });
 
+  if (!form.elements.company) return;
   const alert = $('#form-error');
   const controls = ['company', 'name', 'email', 'phone', 'message', 'consent'];
   function errorFor(field, message = '') {
@@ -192,7 +193,7 @@
       const response = await fetch(form.action, {
         method: 'POST', body: new FormData(form),
         headers: {Accept: 'application/json'},
-        signal: AbortSignal.timeout(20000)
+        signal: AbortSignal.timeout?.(20000)
       });
       const data = await response.json();
       if (!response.ok || data.ok !== true) {

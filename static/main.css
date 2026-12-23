@@ -358,7 +358,10 @@ dialog .btn {width: 100%; margin-top: 26px; height: 52px;}
   .tag {top: 12px; left: 12px;}
   .tag.right {right: 12px;}
   .hint {bottom: 12px; left: 12px; transform: none;}
+  .notes img {object-position: 69% center;}
   .point {width: 32px; height: 32px; font-size: 14px;}
+  .point:nth-of-type(1) {left: 24%;}
+  .point:nth-of-type(3) {left: 91%; top: 76%;}
   .note-info {bottom: 12px; left: 12px;}
   .note-info strong {font-size: 14px;}
   .handle .icon {width: 42px; height: 42px;}
@@ -393,6 +396,7 @@ dialog .btn {width: 100%; margin-top: 26px; height: 52px;}
 }
 @media (max-width: 370px) {
   .brand {font-size: 18px;}
+  .features h2 {font-size: 7.25vw;}
   .hero-actions .btn {min-width: auto; font-size: 14px; padding-inline: 13px;}
   .hero-inner {min-height: 552px; padding-top: 36px;}
   .slide p {font-size: 13px;}
