@@ -1,0 +1,254 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>야누스360 | YANUS360 건설 현장 디지털 트윈 플랫폼</title>
+  <meta name="description" content="야누스360에서 360° 현장 기록을 날짜별로 비교하고 BIM 설계와 대조하세요. 위치별 이슈 관리와 감리 협업을 위한 데모를 신청해 보세요.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="야누스360 | 건설 현장의 모든 순간, 360°로 한눈에">
+  <meta property="og:description" content="360° 현장 기록과 BIM으로 시공 과정을 확인하고 팀과 함께 관리하세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://kim0930.github.io/yanus360/static/images/tower-bim.webp">
+  <link rel="icon" href="./static/images/symbol.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="./static/fonts/PretendardVariable.woff2" crossorigin>
+  <link rel="preload" as="image" href="./static/images/tower-bim.webp">
+  <link rel="stylesheet" href="./static/main.css">
+  <script src="./static/main.js" defer></script>
+  <script src="./static/tour.js" defer></script>
+  <link rel="canonical" href="https://kim0930.github.io/yanus360/">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="icons">
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-upRight" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8Z" fill="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="i-drag" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><circle cx="12" cy="10" r="3.2"/><path d="M20 10c0 5.4-8 12-8 12s-8-6.6-8-12a8 8 0 1 1 16 0Z"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="i-cursor" viewBox="0 0 24 24"><path d="m3 3 7 18 3-8 8-3z"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+  <symbol id="i-tour" viewBox="0 0 24 24"><path d="M9 17.7C4.7 17 2 15.5 2 13.6c0-1 1-2 2.7-2.8M19.3 10.8c1.7.8 2.7 1.8 2.7 2.8 0 2.5-4.3 4.4-10.2 4.4m2.2-2.2L11.6 18l2.4 2.2"/><text x="3.4" y="10.5" stroke="none" font-size="8.8" font-family="Pretendard, sans-serif" letter-spacing="-.55" font-weight="770" fill="currentColor">360°</text></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 1.5 9 5.2v10.6l-9 5.2-9-5.2V6.7L12 1.5ZM3.4 7l8.6 5 8.6-5M12 12v10"/><path stroke-dasharray="1.6 1.8" d="M12 2v10M3.6 17 12 12l8.4 5"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3.6 8A9.3 9.3 0 1 1 3 15M3 3.8v5h5M12 6.6V12l4 2.5"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M14.5 20.6H4.4A1.4 1.4 0 0 1 3 19V5.4A1.4 1.4 0 0 1 4.4 4H7m6 0h2.6A1.4 1.4 0 0 1 17 5.4V8M6.5 9.5h5M6.5 13h3M6.5 16.5h2"/><rect x="7" y="2" width="6" height="4" rx="1"/><path d="M22 14.5c0 3.1-4.5 7.5-4.5 7.5S13 17.6 13 14.5a4.5 4.5 0 0 1 9 0Z"/><circle cx="17.5" cy="14.5" r="1.4"/></symbol>
+</svg>
+
+<a class="skip" href="#main">본문으로 바로가기</a>
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#intro" aria-label="야누스360 홈"><img src="./static/images/symbol.svg" alt="" width="35" height="38">YANUS360</a>
+    <nav id="navigation" aria-label="주요 메뉴">
+      <a href="#intro">제품 소개</a>
+      <a href="#features">주요 기능</a>
+      <a href="#teams">활용 사례</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <button class="btn header-cta" data-demo>데모 신청 <svg class="icon" aria-hidden="true"><use href="#i-upRight"/></svg></button>
+    <button class="menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navigation"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button>
+  </div>
+</header>
+<main id="main">
+  <section id="intro" class="hero" aria-label="제품 소개" aria-roledescription="슬라이드" data-slide="0">
+    <div class="scene" aria-hidden="true">
+      <img class="scene-img on" src="./static/images/tower-bim.webp" alt="" fetchpriority="high">
+      <img class="scene-img" src="./static/images/floor.webp" alt="" fetchpriority="low">
+      <img class="scene-img" src="./static/images/engineers.webp" alt="" fetchpriority="low">
+      <img class="scene-img" id="physical" src="./static/images/tower.webp" alt="" fetchpriority="low">
+    </div>
+    <div class="wrap hero-inner">
+      <div class="hero-content">
+        <div class="kicker">Construction Digital Twin</div>
+        <div aria-live="polite" aria-atomic="true">
+          <div class="slide">
+            <h1>건설 현장의 모든 순간,<br><em>360°</em>로 한눈에</h1>
+            <p>야누스360은 360° 현장 기록과 BIM을 연결해<br>시공 과정과 현장 이슈를 한곳에서 관리합니다.</p>
+          </div>
+          <div class="slide" hidden>
+            <h2>같은 위치, 다른 날짜<br><em>시공 변화</em>를 한눈에</h2>
+            <p>지난 촬영 기록과 현재 모습을 나란히 비교해<br>어떤 공사가 어디까지 진행됐는지 확인하세요.</p>
+          </div>
+          <div class="slide" hidden>
+            <h2>현장에서 사무실까지<br><em>하나의 화면</em>으로</h2>
+            <p>확인이 필요한 위치에 필드노트를 남기고<br>시공팀과 감리팀이 함께 조치 결과를 검토하세요.</p>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <button class="btn" data-demo>데모 신청하기 <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+          <a class="btn outline" id="explore" href="#features"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> 제품 둘러보기</a>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <div class="pager">
+          <button id="prev" class="circle" aria-label="이전 슬라이드"><svg class="icon reverse" aria-hidden="true"><use href="#i-next"/></svg></button>
+          <button id="next" class="circle" aria-label="다음 슬라이드"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+          <span class="slide-n">01</span>
+          <span class="line"><span></span></span>
+          <span class="slide-total">03</span>
+        </div>
+        <button id="bim-switch" role="switch" aria-checked="true" aria-label="BIM 오버레이">
+          <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg><span>BIM <span class="wide">오버레이</span></span><span class="switch"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <nav class="shortcuts" aria-label="기능별 체험 바로가기">
+    <div class="wrap">
+      <a href="#features" data-feature="0"><svg class="icon" aria-hidden="true"><use href="#i-tour"/></svg><span><strong>360° 가상투어</strong>층별·위치별 현장 탐색</span></a>
+      <a href="#features" data-feature="1"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg><span><strong>BIM 설계 비교</strong>설계와 실제 시공 대조</span></a>
+      <a href="#features" data-feature="2"><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg><span><strong>시공 이력 관리</strong>날짜별 공정 변화 비교</span></a>
+      <a href="#features" data-feature="3"><svg class="icon" aria-hidden="true"><use href="#i-note"/></svg><span><strong>필드노트</strong>위치 기반 이슈 관리</span></a>
+    </div>
+  </nav>
+
+  <section class="section features" id="features">
+    <div class="wrap">
+      <div class="eyebrow">Features</div>
+      <h2>야누스360을 직접 체험해 보세요</h2>
+      <div class="workspace">
+        <div class="feature-menu" role="group" aria-label="체험할 기능">
+          <button data-feature="0" aria-pressed="true" aria-controls="viewer"><svg class="icon" aria-hidden="true"><use href="#i-tour"/></svg>360° 가상투어<svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+          <button data-feature="1" aria-pressed="false" aria-controls="viewer"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg>BIM 설계 비교<svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+          <button data-feature="2" aria-pressed="false" aria-controls="viewer"><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg>시공 이력 관리<svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+          <button data-feature="3" aria-pressed="false" aria-controls="viewer"><svg class="icon" aria-hidden="true"><use href="#i-note"/></svg>필드노트<svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+        </div>
+        <div class="viewer" id="viewer">
+          <div class="viewport">
+            <div id="tour" data-url="./static/images/panorama.webp">
+              <canvas tabindex="0" aria-label="건설 현장 360도 파노라마. 드래그하거나 키보드 방향키로 시점을 옮겨 보세요."></canvas>
+              <div class="tour-controls">
+                <button data-zoom="in" aria-label="확대"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+                <button data-zoom="out" aria-label="축소"><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></button>
+              </div>
+              <span class="tag"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> 8층 · 설비 공사</span>
+              <span class="hint"><svg class="icon" aria-hidden="true"><use href="#i-cursor"/></svg> 드래그해서 둘러보세요</span>
+            </div>
+            <div class="compare" hidden>
+              <img src="./static/images/floor.webp" alt="덕트와 배관 설치 후 현장" loading="lazy">
+              <img class="before" src="./static/images/floor-bim.webp" data-bim="./static/images/floor-bim.webp" data-early="./static/images/floor-before.webp" alt="BIM 모델" loading="lazy">
+              <span class="tag left">BIM 모델</span><span class="tag right">시공 현장</span>
+              <div class="handle"><svg class="icon" aria-hidden="true"><use href="#i-drag"/></svg></div>
+              <input aria-label="경계선을 이동해 두 이미지 비교" type="range" min="0" max="100" value="50">
+            </div>
+            <div class="notes" hidden>
+              <img src="./static/images/floor.webp" alt="천장 덕트, 난간과 바닥에 보이는 자재" loading="lazy">
+              <button class="point" aria-pressed="true" aria-label="덕트 이음부 확인">1</button>
+              <button class="point" aria-pressed="false" aria-label="안전 난간 점검">2</button>
+              <button class="point" aria-pressed="false" aria-label="자재 정리">3</button>
+              <div class="note-info" aria-live="polite">
+                <strong>덕트 이음부 확인</strong><span>설비팀 · 검토 중</span>
+              </div>
+            </div>
+          </div>
+          <span class="sample">기능 체험용 예시 이미지</span>
+        </div>
+        <div class="descriptions" aria-live="polite">
+          <div><h3>현장 한가운데 서 있는 것처럼</h3><p>촬영한 날짜와 층을 선택해 이동하고, 시선을 돌려 기둥 뒤쪽이나 천장 설비까지 확인하세요.</p></div>
+          <div hidden><h3>설계한 위치에 시공됐을까요?</h3><p>같은 위치와 방향으로 맞춘 BIM 모델과 현장 사진을 겹쳐 보세요. 배관과 덕트가 설계대로 설치됐는지 확인할 수 있습니다.</p></div>
+          <div hidden><h3>마감 전 모습을 다시 확인하세요</h3><p>같은 장소에서 서로 다른 날 촬영한 기록을 비교하세요. 천장 마감으로 가려진 배관이 어디를 지나는지도 찾아볼 수 있습니다.</p></div>
+          <div hidden><h3>조치가 필요한 바로 그곳에</h3><p>현장 사진에 메모를 남기고 담당자와 기한을 지정하세요. 보완을 요청한 위치에서 조치 결과까지 확인할 수 있습니다.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section teams wrap" id="teams">
+    <div class="team-photo">
+      <img loading="lazy" src="./static/images/engineers.webp" alt="건설 현장에서 태블릿으로 시공 상태를 검토하는 두 사람">
+    </div>
+    <div class="team-info">
+      <div class="eyebrow">Use cases</div>
+      <h2>같은 현장을 보며<br>각자의 일을 더 정확하게</h2>
+      <div class="roles">
+        <details name="role" open>
+          <summary>시공사 <span>공정 관리</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>층별 시공 기록을 보면서 계획 대비 진도를 확인하세요. 회의 중에는 가상투어 화면을 함께 보며 다음 작업 위치를 짚을 수 있습니다.</p>
+        </details>
+        <details name="role">
+          <summary>감리단 <span>품질 검토</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>공종별 체크리스트에 현장 사진과 필드노트를 연결하세요. 보완 요청과 재검토 결과를 기록하고 검토 보고서를 PDF로 내려받을 수 있습니다.</p>
+        </details>
+        <details name="role">
+          <summary>설계사 <span>설계 대조</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>BIM과 현장 사진을 같은 방향에서 비교하세요. 설계와 달라 보이는 부분을 표시해 시공팀에 확인을 요청할 수 있습니다.</p>
+        </details>
+        <details name="role">
+          <summary>발주처 <span>사업 현황 파악</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>여러 현장의 시공 기록을 사무실에서 열어 보세요. 공정표에서 진도를 확인하고 주요 이슈가 어떻게 처리됐는지 살펴볼 수 있습니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <div class="wrap faq-inner">
+      <div><div class="eyebrow">FAQ</div><h2>자주 묻는 질문</h2></div>
+      <div>
+        <details><summary>야누스360은 어떤 서비스인가요?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>야누스360(YANUS360)은 건설 현장을 360° 사진으로 기록하고 BIM 설계와 비교하는 디지털 트윈 플랫폼입니다. 시공사, 감리단, 설계사, 발주처가 같은 위치를 보며 이슈와 검토 결과를 공유합니다.</p>
+        </details>
+        <details><summary>현장 촬영 자료는 어떻게 활용하나요?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>360° 카메라로 촬영한 사진이나 영상을 프로젝트에 올리면 날짜와 층별로 가상투어를 만들 수 있습니다. 평면도에서 원하는 지점을 선택해 해당 위치의 기록을 다시 볼 수 있습니다.</p>
+        </details>
+        <details><summary>BIM 모델이 없어도 사용할 수 있나요?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>네. 360° 현장 기록만으로 가상투어와 날짜별 비교, 필드노트를 사용할 수 있습니다. BIM 설계와 비교하려면 프로젝트에 IFC 또는 Revit 모델을 추가하세요.</p>
+        </details>
+        <details><summary>외부 협력사와도 함께 검토할 수 있나요?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>프로젝트에 협력사를 초대해 역할에 따라 권한을 부여할 수 있습니다. 라이브 세션에서는 같은 가상투어 화면을 보며 시공 상태를 논의할 수 있습니다.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+  <section class="contact">
+    <div class="wrap">
+      <h2>우리 현장에 맞는 데모를 신청하세요</h2>
+      <button data-demo class="btn">데모 신청하기 <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#intro" aria-label="야누스360 홈"><img src="./static/images/symbol.svg" alt="" width="35" height="38">YANUS360</a>
+  <span>© 2026 야누스360</span>
+  <button data-privacy>개인정보 수집·이용 안내</button>
+  <a class="to-top" href="#intro" aria-label="맨 위로"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+</footer>
+<dialog id="demo" aria-labelledby="demo-title">
+  <button class="close" aria-label="데모 신청 닫기" data-close><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button>
+  <form id="demo-form">
+    <h2 id="demo-title">야누스360 데모</h2>
+    <p>온라인 데모 신청을 준비하고 있습니다. 주요 기능을 먼저 체험해 보세요.</p>
+    <a class="btn submit" href="#features" data-close>현장 체험하기</a>
+  </form>
+  <div class="success" tabindex="-1" hidden>
+    <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+    <h2 id="success-title">데모 신청이 접수되었습니다</h2>
+    <p>야누스360 담당자가 남겨 주신 연락처로<br>데모 일정을 안내해 드리겠습니다.</p>
+    <button data-close class="btn">확인</button>
+  </div>
+</dialog>
+
+<dialog id="privacy" aria-labelledby="privacy-title">
+  <button class="close" aria-label="개인정보 안내 닫기" data-close><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button>
+  <h2 id="privacy-title">개인정보 수집·이용 안내</h2>
+  <p>야누스360은 데모 신청에 응대하고 일정을 조율하기 위해 다음 정보를 수집합니다.</p>
+  <dl>
+    <dt>필수 항목</dt><dd>회사명, 이름, 업무 이메일</dd>
+    <dt>선택 항목</dt><dd>연락처, 문의 내용</dd>
+    <dt>보유 기간</dt><dd>신청일로부터 1년</dd>
+  </dl>
+  <p>수집·이용에 동의하지 않으실 수 있습니다. 필수 항목에 동의하지 않으면 데모 신청이 어렵습니다. 선택 항목은 입력하지 않아도 신청할 수 있습니다.</p>
+  <p>시행일 2026-12-23</p>
+  <button class="btn" data-close>확인</button>
+</dialog>
+
+</body>
+</html>
